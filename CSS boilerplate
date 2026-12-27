@@ -1,0 +1,37 @@
+/* Variables */
+:root {
+  --primary: #2563eb;
+  --text: #1f2937;
+  --bg: #ffffff;
+  --space: 1rem;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+img, video { max-width: 100%; height: auto; display: block; }
+a { color: var(--primary); }
+
+/* Layout */
+header, main, footer {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+  padding-block: var(--space);
+}
+section { margin-bottom: calc(var(--space) * 2); }
+
+/* Larger screens */
+@media (min-width: 768px) {
+  :root { --space: 1.5rem; }
+}
